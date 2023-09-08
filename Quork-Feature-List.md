@@ -8,4 +8,5 @@
 - Macro to time how long a function takes to execute
 - Macros to strip leading whitespace from string
 - Macro to derive the From trait for a tuple type
+- Macro and trait to list all available enum variants.
 - Do While loop
